@@ -1,0 +1,110 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+
+/* Fondo general */
+body {
+  background: #0f172a;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+
+/* Contenedor */
+.form-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #111827;
+  border-radius: 12px;
+  color: #e5e7eb;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Títulos */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+/* Cliente input */
+.client-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Item row */
+.item-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.item-row input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+}
+
+/* Botón agregar */
+.add-btn {
+  max-width: 350px;
+
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+}
+
+/* Botón guardar */
+.submit-btn {
+  max-width: 350px;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+/* Hover */
+button:hover {
+  opacity: 0.9;
+}
+
+/* Total */
+.total {
+  text-align: right;
+  font-size: 1.6rem;
+  margin-top: 15px;
+  color: #4ade80;
+}
+
+/* Chrome, Safari */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
